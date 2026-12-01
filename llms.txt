@@ -1,0 +1,23 @@
+# Intellect Club Online Super Jump (superjump.store)
+
+> English-language site: an online course in the Super Jump method, the Intellect Club and the free smile tracker GO SMILE. The author is Matvey Kharitonov, a Super Jump participant. This is not the official Super Jump site and not a shop; nothing is sold here.
+
+The materials are informational and not medical advice; no result is guaranteed. Links to the course and GO SMILE are partner links.
+
+## Pages
+
+- https://superjump.store/
+- https://superjump.store/super-jump/
+- https://superjump.store/super-jump/about-the-method/
+- https://superjump.store/super-jump/how-the-course-works/
+- https://superjump.store/super-jump/intellect-club/
+- https://superjump.store/go-smile/
+- https://superjump.store/go-smile/how-it-works/
+- https://superjump.store/go-smile/install-android/
+- https://superjump.store/go-smile/install-iphone/
+- https://superjump.store/faq/
+- https://superjump.store/contact/
+- https://superjump.store/about/
+- https://superjump.store/terms/
+
+Sitemap: https://superjump.store/sitemap.xml
